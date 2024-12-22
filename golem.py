@@ -18,9 +18,34 @@ loop = asyncio.get_event_loop()
 
 TOKEN = '7497463581:AAEEZNgS81WQZoIL2fh3yK9Ko6W5TnJSQeU'
 MONGO_URI = 'mongodb+srv://Bishal:Bishal@bishal.dffybpx.mongodb.net/?retryWrites=true&w=majority&appName=Bishal'
-FORWARD_CHANNEL_ID = -1002497359598          #telegram mai group bana ke chat id dalo      
-CHANNEL_ID = -1002497359598                      #telegram mai group bana ke chat id dalo      
-error_channel_id = -1002497359598                   #telegram mai group bana ke chat id dalo      
+FORWARD_CHANNEL_ID = -1001734866419          #telegram mai group bana ke chat id dalo      
+CHANNEL_ID = -1001734866419                      #telegram mai group bana ke chat id dalo      
+error_channel_id = -1001734866419{
+  "message_id": 966,
+  "from": {
+    "id": 7050689205,
+    "is_bot": false,
+    "first_name": "Jitu",
+    "language_code": "en"
+  },
+  "chat": {
+    "id": 7050689205,
+    "first_name": "Jitu",
+    "type": "private"
+  },
+  "date": 1734866419,
+  "text": "https://t.me/ddoschannel1",
+  "entities": [
+    {
+      "offset": 0,
+      "length": 25,
+      "type": "url"
+    }
+  ],
+  "link_preview_options": {
+    "is_disabled": true
+  }
+}                   #telegram mai group bana ke chat id dalo      
 
 logging.basicConfig(format='%(asctime)s - %(name)s - %(levelname)s - %(message)s', level=logging.INFO)
 
