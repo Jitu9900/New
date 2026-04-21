@@ -417,7 +417,7 @@ body{background:var(--bg);color:var(--text);font-family:'Plus Jakarta Sans',sans
 <!-- FIREBASE SDKs -->
 <script type="module">
   import { initializeApp } from 'https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js';
-  import { getAuth, GoogleAuthProvider, signInWithPopup, signInWithRedirect, getRedirectResult, onAuthStateChanged, signOut } from 'https://www.gstatic.com/firebasejs/10.12.0/firebase-auth.js';
+  import { getAuth, GoogleAuthProvider, signInWithRedirect, signInWithRedirect, getRedirectResult, onAuthStateChanged, signOut } from 'https://www.gstatic.com/firebasejs/10.12.0/firebase-auth.js';
   import { getFirestore, doc, getDoc, setDoc, updateDoc, onSnapshot } from 'https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore.js';
 
   // ══════════════════════════════════════
@@ -485,7 +485,7 @@ body{background:var(--bg);color:var(--text);font-family:'Plus Jakarta Sans',sans
       document.getElementById('loginBtn').disabled = true;
       let result;
       try {
-        result = await signInWithPopup(auth, provider);
+        result = await signInWithRedirect(auth, provider);
       } catch(e) {
         // Popup blocked → try redirect
         await signInWithRedirect(auth, provider);
